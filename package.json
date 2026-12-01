@@ -29,10 +29,10 @@
     "vite": "^7.1.12"
   },
   "dependencies": {
-    "@capacitor/core": "^8.6.2",
-    "@capacitor/ios": "^8.6.2",
-    "@supabase/supabase-js": "2.119.0",
-    "jose": "^6.2.17"
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/ios": "^8.6.3",
+    "@supabase/supabase-js": "2.119.2",
+    "jose": "^6.2.18"
   },
   "build": {
     "appId": "com.languagestudycoach.desktop",
